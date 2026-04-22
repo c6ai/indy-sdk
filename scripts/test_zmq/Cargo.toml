@@ -14,6 +14,6 @@ rust-base58 = "0.0.4"
 clap = "2.33.0"
 
 [dependencies.ursa]
-version = "0.3.2"
+version = "0.3.7"
 default-features = false
 features = ["ed25519", "x25519"]
